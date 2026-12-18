@@ -1,1 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
 
+<title>AIPTech Aging in Place</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #e8edf2;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #164b65;
+}
+
+h2 {
+    color: #17617b;
+}
+
+.brochure {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.panel {
+    background: white;
+    border-top: 8px solid #147d89;
+    padding: 24px;
+    min-height: 350px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.cover {
+    background: #164b65;
+    color: white;
+}
+
+.cover h1 {
+    color: white;
+}
+
+button {
+    background: #147d89;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .brochure {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>AIPTech | Aging in Place</h1>
+
+<div class="brochure">
+
+<section class="panel">
+    <h2>First Reveal</h2>
+    <p>
+    Independence begins with a safer home.
+    Discover practical improvements
+    that support everyday living.
+    </p>
+</section>
+
+<section class="panel">
+    <h2>Contact Us</h2>
+    <p>
+    Learn about home assessments,
+    practical modifications,
+    and supportive technologies.
+    </p>
+</section>
+
+<section class="panel cover">
+    <h1>AIPTech</h1>
+    <h2 style="color:white;">
+    Living Safely. Living Independently.
+    </h2>
+    <p>
+    Your home. Your independence.
+    Your peace of mind.
+    </p>
+</section>
+
+<section class="panel">
+    <h2>Home Safety</h2>
+    <p>
+    Identify potential hazards,
+    improve accessibility,
+    and make daily activities easier.
+    </p>
+</section>
+
+<section class="panel">
+    <h2>A Plan That Fits You</h2>
+    <p>
+    Every home and every individual
+    is different.
+
+    Improvements can be prioritized
+    and completed over time.
+    </p>
+</section>
+
+<section class="panel">
+    <h2>Smart Home Support</h2>
+    <p>
+    Thoughtful technology can help
+    families stay informed while
+    supporting independence.
+    </p>
+
+    <button onclick="showMessage()">
+        Learn More
+    </button>
+</section>
+
+</div>
+
+<script>
+function showMessage() {
+    alert("Welcome to AIPTech!");
+}
+</script>
+
+</body>
+</html>
